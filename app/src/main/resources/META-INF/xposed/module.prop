@@ -1,0 +1,7 @@
+id=com.brycewg.asrkb.imebridge
+name=BiBi IME Bridge
+version=0.3.5
+versionCode=24
+author=Bryce
+description=Insert speech recognition results and record audio on request through the active keyboard.
+minApi=82

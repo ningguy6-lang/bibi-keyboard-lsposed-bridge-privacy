@@ -1,0 +1,27 @@
+# Local SDK and IDE files.
+local.properties
+.idea/
+
+# Gradle state and build outputs.
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Packaged artifacts should be attached to releases, not committed.
+*.apk
+*.aab
+*.ap_
+
+# Local signing material and device audit data.
+*.jks
+*.keystore
+*.p12
+keystore.properties
+key.properties
+/桥接数据流核查.json
+
+# Misc local output.
+captures/
+*.log
+.DS_Store
